@@ -1,164 +1,85 @@
 <!DOCTYPE html>
-<html lang="pt-BR">
+<html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="darkreader-lock">
-  <meta name="color-scheme" content="only light">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title data-i18n="doc_title">Portfólio • Gabriel Henrique Gemelli</title>
-  <link rel="icon" type="image/x-icon" href="assets/mais bonito.jfif">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;700;800;900&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gabriel Henrique Gemelli | Backend Engineer</title>
+  <meta name="description" content="Portfolio of Gabriel Henrique Gemelli, backend engineer working with Java, Spring Boot and AWS.">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-  <a class="skip-link" href="#sobre" data-i18n="skip">Pular para o conteúdo</a>
+  <a class="skip" href="#main">Skip to content</a>
 
-  <header class="navbar" id="navbar">
-    <div class="nav-container">
-      <a class="nav-logo" href="#hero">Gabriel Gemelli</a>
-      <nav class="nav-links" id="nav-links" aria-label="Principal">
-        <a href="#sobre" class="nav-link" data-i18n="nav_about">Sobre</a>
-        <a href="#trajeto" class="nav-link" data-i18n="nav_xp">Trajeto</a>
-        <a href="#ferramentas" class="nav-link" data-i18n="nav_tools">Ferramentas</a>
-        <a href="#contato" class="nav-link" data-i18n="nav_contact">Contato</a>
+  <header class="site-header">
+    <div class="wrap bar">
+      <a class="brand" href="#top">Gabriel H. Gemelli</a>
+      <nav aria-label="Main">
+        <a href="#stack">Stack</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
       </nav>
-      <div class="nav-actions">
-        <button class="lang-btn" data-set-lang="pt" type="button" aria-label="Português">PT</button>
-        <button class="lang-btn" data-set-lang="en" type="button" aria-label="English">EN</button>
-        <button class="mobile-menu-btn" id="mobile-menu-btn" type="button" aria-label="Menu" aria-controls="nav-links" aria-expanded="false">
-          <span></span><span></span><span></span>
-        </button>
-      </div>
     </div>
   </header>
 
-  <main>
-    <section class="hero" id="hero">
-      <div class="intro" aria-hidden="true">
-        <div class="intro-body">
-          <p class="label intro-sub" data-i18n="intro_sub">Portfólio · 2026</p>
-          <p class="intro-name"><span class="intro-first">Gabriel</span><em class="intro-last">Gemelli</em></p>
-          <p class="intro-line" data-i18n="intro_line">Desenvolvedor back-end em Passo Fundo, RS.</p>
-        </div>
-        <p class="label intro-hint"><span class="orb"></span><span data-i18n="intro_hint">role para abrir</span></p>
-      </div>
-      <div class="hero-dark" aria-hidden="true"></div>
-      <div class="container">
-        <p class="label label--accent" data-i18n="hero_label">O que eu faço</p>
-        <h1 class="hero-title" data-i18n="hero_title">Eu construo o que você <em>não vê.</em></h1>
-        <p class="hero-sub" data-i18n="hero_sub">Back ends em Java e Spring Boot, com IA que responde citando a fonte.</p>
-      </div>
+  <main id="main">
+    <section class="wrap hero" id="top">
+      <p class="eyebrow">Backend Engineer | Java, Spring Boot, AWS</p>
+      <h1>Gabriel Henrique Gemelli</h1>
+      <p class="lead">I build backend services with Java and Spring Boot. I work with AI coding assistants every day, and they doubled the number of things I deliver and their quality. I'm a Computer Science student at Atitus, based in Brazil, and I speak English fluently.</p>
+      <p class="actions">
+        <a class="btn" href="#projects">See projects</a>
+        <a class="btn ghost" href="#contact">Get in touch</a>
+      </p>
     </section>
 
-    <section class="section" id="sobre">
-      <div class="container about">
-        <div class="about-year">
-          <p class="label label--accent" data-i18n="about_label">Sobre</p>
-          <p class="about-big">2023</p>
-          <p class="serif-note" data-i18n="about_note">escrevo APIs desde então.</p>
-        </div>
-        <div class="about-body">
-          <p class="about-lead" data-i18n="about_body_pt">Sou desenvolvedor back-end na AI/R, com Java e Spring Boot. Estudo Ciência da Computação na ATITUS. Meu maior projeto é o OrganizAI, um assistente que lê documentos de obra e responde citando o documento e a página.</p>
-          <ul class="stats" id="about-stats"></ul>
-          <ol class="highlights" id="about-highlights"></ol>
-        </div>
-      </div>
+    <section class="wrap" id="stack" aria-labelledby="stack-h">
+      <h2 id="stack-h">Stack</h2>
+      <dl class="stack">
+        <div><dt>Languages</dt><dd>Java, TypeScript, SQL</dd></div>
+        <div><dt>Backend</dt><dd>Spring Boot, Spring Security, Spring Cloud, Node.js, REST APIs</dd></div>
+        <div><dt>Data</dt><dd>PostgreSQL, MySQL, MongoDB, Flyway</dd></div>
+        <div><dt>Cloud and tools</dt><dd>AWS, Docker, Git, Postman</dd></div>
+        <div><dt>Also used</dt><dd>Angular, Flutter</dd></div>
+      </dl>
     </section>
 
-    <section class="section" id="trajeto">
-      <div class="container">
-        <div class="section-head">
-          <h2 class="section-title" data-i18n="xp_title">Trajeto<span class="dot">.</span></h2>
-          <p class="label" data-i18n="xp_hint">Do mais recente ao primeiro.</p>
-        </div>
-        <div class="cards" id="trajeto-cards"></div>
-      </div>
+    <section class="wrap" id="projects" aria-labelledby="projects-h">
+      <h2 id="projects-h">Projects</h2>
+      <ul class="cards">
+        <li class="card">
+          <h3>OrganizAI</h3>
+          <p>Capstone project, built in a group over 6 months, presented, delivered and approved. It is live online. I built the back end (Java 21, Spring Boot, Spring Security with Cognito JWT, PostgreSQL), the front end and the AWS integration. The app answers questions from a project's documents and tells you which document each answer came from.</p>
+          <p class="meta">Java 21 · Spring Boot · PostgreSQL · AWS · Flutter</p>
+          <p><a href="https://www.organizaii.com.br/">Visit organizaii.com.br</a> <span class="note">(the code is in private repositories)</span></p>
+        </li>
+        <li class="card">
+          <h3>Microservices_java</h3>
+          <p>A personal study project in Spring Boot microservices. A gateway routes requests to 11 services, which find each other through Eureka, read configuration from a config server, call each other with OpenFeign and use a Resilience4j circuit breaker. Each data service has its own PostgreSQL database with Flyway migrations. Everything starts with Docker Compose.</p>
+          <p class="meta">Spring Cloud · Eureka · OpenFeign · Resilience4j · Docker</p>
+          <p><a href="https://github.com/Gabriel-Henrique-Gemelli/Microservices_java">View on GitHub</a></p>
+        </li>
+        <li class="card">
+          <h3>GlicoHouse</h3>
+          <p>Back end of an e-commerce REST API for insulin products. It has JWT login with admin and customer roles, password reset by e-mail, products with stock, a shopping cart with checkout, and admin reports on best sellers, low stock, top customers and sales.</p>
+          <p class="meta">Java 21 · Spring Boot · Spring Security · MySQL</p>
+          <p><a href="https://github.com/Gabriel-Henrique-Gemelli/GlicoHouse">View on GitHub</a></p>
+        </li>
+      </ul>
     </section>
 
-    <section class="section" id="projetos">
-      <div class="container">
-        <div class="section-head">
-          <h2 class="section-title" data-i18n="projects_title">Projetos<span class="dot">.</span></h2>
-        </div>
-        <div class="cards" id="projects"></div>
-      </div>
-    </section>
-
-    <section class="section" id="ferramentas">
-      <div class="container">
-        <h2 class="section-title" id="tools-title">Caixa de <em>ferramentas</em></h2>
-        <div class="tools-band" id="tools-band" aria-hidden="true"></div>
-        <ul class="tools" id="tools-grid"></ul>
-      </div>
-    </section>
-
-    <section class="section" id="certificados">
-      <div class="container">
-        <h2 class="section-title" data-i18n="certs_title">Certificados<span class="dot">.</span></h2>
-        <div id="cert-grid" class="certs-grid"></div>
-        <p id="cert-empty" class="label" data-i18n="certs_empty" style="display:none">Nenhum certificado disponível no momento.</p>
-      </div>
-    </section>
-
-    <section class="section" id="formacao">
-      <div class="container">
-        <h2 class="section-title" id="edu-title">Formação<span class="dot">.</span></h2>
-        <div class="edu" id="edu-list"></div>
-        <p class="edu-langs" id="langs-line"></p>
-      </div>
-    </section>
-
-    <section class="section section--contact" id="contato">
-      <div class="container">
-        <h2 class="section-title" id="contact-title">Contato<span class="dot">.</span></h2>
-        <p class="contact-sub" id="contact-sub"></p>
-        <ul class="contact-list" id="contact-list"></ul>
-      </div>
+    <section class="wrap" id="contact" aria-labelledby="contact-h">
+      <h2 id="contact-h">Contact</h2>
+      <ul class="contact">
+        <li><a href="mailto:gabrielhenriquegemelli@gmail.com">gabrielhenriquegemelli@gmail.com</a></li>
+        <li><a href="https://www.linkedin.com/in/gabriel-henrique-gemelli">LinkedIn</a></li>
+        <li><a href="https://github.com/Gabriel-Henrique-Gemelli">GitHub</a></li>
+        <li><a href="assets/Gabriel-Henrique-Gemelli.pdf">Resume (PDF)</a></li>
+      </ul>
     </section>
   </main>
 
-  <div id="cert-modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="cert-modal-title">
-    <div class="modal-overlay" id="cert-overlay"></div>
-    <div class="modal-content">
-      <div class="modal-header">
-        <h2 id="cert-modal-title" data-field="name"></h2>
-        <p data-field="meta"></p>
-      </div>
-      <div class="modal-body">
-        <iframe data-field="pdf" id="certificate-viewer" title="Pré-visualização do certificado" style="display:none"></iframe>
-      </div>
-      <div class="modal-footer">
-        <button class="btn" type="button" onclick="closeCertModal()" data-i18n="modal_close">Fechar</button>
-      </div>
-    </div>
-  </div>
-
-  <div id="alerta" class="modal" role="dialog" aria-modal="true" aria-labelledby="alerta-title">
-    <div class="modal-overlay" id="alerta-overlay"></div>
-    <div class="modal-content modal-content--small">
-      <div class="modal-header">
-        <h2 id="alerta-title" data-i18n="alert_title">Pronto!</h2>
-        <p data-i18n="alert_msg">E-mail copiado.</p>
-      </div>
-      <div class="modal-footer">
-        <button class="btn" type="button" onclick="fecharAlerta()" data-i18n="alert_ok">OK</button>
-      </div>
-    </div>
-  </div>
-
-  <footer class="footer">
-    <div class="container footer-content">
-      <p>Gabriel Henrique Gemelli © <span id="year"></span></p>
-      <p data-i18n="footer_place">Passo Fundo, RS</p>
-      <a href="#hero" data-i18n="footer_top">topo ↑</a>
-    </div>
+  <footer class="wrap foot">
+    <p>Gabriel Henrique Gemelli · Passo Fundo, RS, Brazil</p>
   </footer>
-
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js" integrity="sha512-7eHRwcbYkK4d9g/6tD/mhkf++eoTHwpNM9woBxtPUBWm67zeAfFC+HrdoE2GanKeocly/VxeLvIqwvCdk7qScg==" crossorigin="anonymous" referrerpolicy="no-referrer" defer></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js" integrity="sha512-onMTRKJBKz8M1TnqqDuGBlowlH0ohFzMXYRNebz+yOcc5TQr/zAKsthzhuv0hiyUKEiQEQXEynnXCvNTOk50dg==" crossorigin="anonymous" referrerpolicy="no-referrer" defer></script>
-  <script src="Script.js" defer></script>
-  <script src="animacao.js" defer></script>
 </body>
 </html>
